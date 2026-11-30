@@ -51,7 +51,7 @@ Dương nhìn nam diễn viên đang ngồi trên long ỷ cách đó không xa.
 
 Cô nhìn thêm một chút rồi cúi xuống kiểm tra lại thanh kiếm đạo cụ của mình.
 
-— Cái cô tóc dài kia! Lát nữa em múa xong thì rút kiếm lao về phía hoàng thượng nhé. Cận vệ sẽ tiến lên chặn kiếm, sau đó em bị đâm ngã xuống. Đơn giản thế thôi.
+— Cái cô tóc dài kia! Lát nữa cháu múa xong thì rút kiếm lao về phía hoàng thượng nhé. Cận vệ sẽ tiến lên chặn kiếm, sau đó cháu bị đâm ngã xuống. Đơn giản thế thôi.
 
 — Vâng ạ.
 
@@ -91,7 +91,7 @@ Cô nằm bất động.
 
 Đạo diễn lập tức cúi xuống xem lại đoạn phim vừa quay.
 
-— Cái động tác xoay eo vừa rồi rất khó đấy! Đường chân tạo thành một vòng cung rất hoàn hảo. Đoạn này không có trong kịch bản ban đầu đúng không em?
+— Cái động tác xoay eo vừa rồi rất khó đấy! Đường chân tạo thành một vòng cung rất hoàn hảo. Đoạn này không có trong kịch bản ban đầu đúng không cháu?
 
 — Vâng ạ...
 

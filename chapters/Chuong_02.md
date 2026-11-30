@@ -15,7 +15,7 @@ Trước phản ứng tích cực của khán giả, đạo diễn quyết đị
 
 Sáng hôm ấy, Duy đang ngồi làm việc trước máy tính thì nhận được điện thoại.
 
-— Cậu có muốn tiếp tục tham gia bộ phim không?
+— Cháu có muốn tiếp tục tham gia bộ phim không?
 
 — Không phải cảnh của cháu đã quay xong rồi sao ạ?
 
